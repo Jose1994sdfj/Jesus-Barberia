@@ -111,6 +111,7 @@
 <!-- Fonts: Tipografía más humana -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <!-- Firebase SDK (compat) -->
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
@@ -881,71 +882,6 @@ footer{
 }
 .promos-img-btn:hover{opacity:.85;}
 
-/* ─── PROMOS ─────────────────────────────────────── */
-#promos{
-  padding:5.5rem 2.5rem;
-  background:var(--lima);
-}
-.promos-inner{
-  display:grid; grid-template-columns:1fr 1fr;
-  gap:4rem; align-items:center;
-  max-width:1100px; margin:0 auto;
-}
-.promos-tag{
-  display:inline-block;
-  font-family:'Montserrat',sans-serif; font-size:.62rem;
-  font-weight:800; letter-spacing:.2em; text-transform:uppercase;
-  color:var(--negro); opacity:.5; margin-bottom:1rem;
-}
-.promos-tit{
-  font-family:'Montserrat',sans-serif; font-weight:800;
-  font-size:clamp(2.4rem,5vw,4rem); line-height:.95;
-  letter-spacing:-.02em; color:var(--negro); margin-bottom:1.2rem;
-}
-.promos-tit em{font-style:normal; text-decoration:underline; text-decoration-thickness:3px;}
-.promos-desc{
-  font-size:.88rem; color:rgba(8,8,8,.65);
-  line-height:1.7; max-width:38ch; font-weight:400;
-}
-.promos-form-wrap{
-  background:var(--negro);
-  border-radius:var(--radius-lg);
-  padding:2.2rem;
-}
-.promos-input-row{
-  display:flex; flex-direction:column; gap:.8rem; margin-bottom:1rem;
-}
-.promos-input{
-  background:var(--gris); border:1px solid var(--gris2);
-  color:var(--blanco); padding:.9rem 1.1rem;
-  border-radius:var(--radius-sm); font-family:'Poppins',sans-serif;
-  font-size:.85rem; font-weight:300; width:100%;
-  transition:border-color .2s; outline:none;
-}
-.promos-input::placeholder{color:var(--humo);}
-.promos-input:focus{border-color:var(--lima);}
-.promos-btn{
-  width:100%; background:var(--lima); color:var(--negro);
-  border:none; padding:1rem; border-radius:40px;
-  font-family:'Montserrat',sans-serif; font-size:.78rem;
-  font-weight:800; letter-spacing:.08em; text-transform:uppercase;
-  cursor:pointer; transition:opacity .2s;
-}
-.promos-btn:hover{opacity:.85;}
-.promos-btn:disabled{opacity:.5; cursor:not-allowed;}
-.promos-legal{
-  font-size:.62rem; color:var(--humo); text-align:center;
-  margin-top:.8rem; letter-spacing:.05em;
-}
-.promos-gracias{
-  text-align:center; padding:1rem 0;
-}
-.gracias-icon{font-size:2.5rem; display:block; margin-bottom:.8rem;}
-.promos-gracias h3{
-  font-family:'Montserrat',sans-serif; font-weight:800;
-  font-size:1.4rem; color:var(--lima); margin-bottom:.5rem;
-}
-.promos-gracias p{font-size:.85rem; color:var(--humo); line-height:1.6;}
 
 @keyframes slideUp{
   from{opacity:0;transform:translateY(38px);}
@@ -1146,13 +1082,12 @@ footer{
   .nav-cta{display:none;}
   .nav-hamburger{display:flex;}
   .nav-drawer{display:flex;}
-  #servicios,#cupones,#promos,#contacto{padding:4rem 1.2rem;}
+  #servicios,#cupones,#contacto{padding:4rem 1.2rem;}
   .servicio-card{flex:0 0 260px;}
   .cupon-card{flex:0 0 280px;}
   .promos-hero{grid-template-columns:1fr; min-height:auto; margin:0 1.2rem;}
   .promos-hero-img{height:320px;}
   .promos-hero-txt{padding:2rem 1.5rem; height:auto;}
-  .promos-inner{grid-template-columns:1fr;}
   #contacto{grid-template-columns:1fr;}
   footer{grid-template-columns:1fr;padding:2.2rem 1.2rem 1.4rem;}
   .ft-copy{flex-direction:column;}
@@ -1255,18 +1190,18 @@ footer{
 /* REDISEÑO: menos ruido, citas y ubicación al frente. Solo estilos; no cambia IDs ni lógica. */
 .ticker,.hero-ghost,.tienda-cta-banner,.rd-hide,.hero-sub,.servicios-desc,.servicios-tag,.sec-note,.cupones-subt,.promos-img-extra{display:none!important}
 .hero-social-proof>*:nth-child(-n+4){display:none!important}
-.hero{min-height:auto!important;padding-top:6rem!important;padding-bottom:2.2rem!important}
+.hero{min-height:auto!important;padding-top:0!important;padding-bottom:1.2rem!important}
 .hero-h1{font-size:clamp(2.6rem,9vw,4.8rem)!important;line-height:1!important}
 .hero-btns{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
 .hero-btns .btn{padding:1rem 1.6rem;font-size:.9rem}
 .rd-ig{font-size:.8rem;color:var(--humo);text-decoration:underline;text-underline-offset:3px}
 .hero-addr{font-size:.85rem!important}
-#galeria,#servicios,#cupones,#productos,#promos,#contacto{padding:2.2rem 1.25rem!important}
+#galeria,#servicios,#cupones,#productos,#contacto{padding:2.2rem 1.25rem!important}
 .sec-tit,.cupones-titulo,.servicios-tit{font-size:clamp(1.5rem,5vw,2.1rem)!important;line-height:1.1!important}
 .cupones-titulo br,.servicios-tit br{display:none}
 .sec-row,.servicios-header,.cupones-header{margin-bottom:1rem!important}
 /* Carruseles: tarjetas pequeñas, se ven varias y es fácil deslizar */
-#galeriaTrack img,.galeria-img{height:150px!important;width:auto!important;max-width:none;object-fit:cover;border-radius:12px}
+#galeriaTrack img,.galeria-img{flex:0 0 auto!important;height:230px!important;width:auto!important;max-width:none!important;object-fit:contain!important;border-radius:12px}
 .producto-card{flex:0 0 158px!important;width:158px!important;min-width:0!important}
 .prod-img-wrap{height:120px!important;padding:.5rem!important}
 .prod-img{width:100%!important;height:100%!important;object-fit:contain!important}
@@ -1277,10 +1212,26 @@ footer{
 .carrusel-nav{display:none!important}
 #galeriaTrack,#serviciosTrack,#carruselTrack,#productosTrack{touch-action:pan-y}
 /* Barra fija: citas y ubicación siempre a un toque */
+/* Tipografía: menos técnica, más cercana */
+*{text-transform:none!important;letter-spacing:normal!important}
+body,button,input,textarea,select{font-family:'Nunito Sans',system-ui,-apple-system,sans-serif!important}
+h1,h2,h3,.hero-h1,.sec-tit,.servicios-tit,.cupones-titulo,.prod-nombre,.proof-num{font-family:'Fraunces',Georgia,serif!important;font-weight:700!important;letter-spacing:-.01em!important}
+.nav-links{gap:2rem!important}
+.nav-links a,.nav-contacto-btn{font-size:1rem!important;font-weight:700!important;color:rgba(240,240,237,.88)!important}
+.nav-links a:hover,.nav-contacto-btn:hover{color:var(--lima)!important}
+.btn,.nav-cta,.rd-bar a{font-weight:800!important;font-size:1rem}
+.hero-tag,.hero-addr,.proof-label{font-size:.95rem!important;font-weight:600!important}
+/* Botón de menú con texto, para que se note que ahí está la navegación */
+.nav-hamburger{width:auto!important;height:46px!important;flex-direction:row!important;gap:.6rem!important;padding:0 1rem 0 .9rem!important;border:1.5px solid var(--lima)!important;border-radius:999px!important;background:rgba(214,255,0,.1)!important;color:var(--blanco)}
+.nh-bars{display:flex;flex-direction:column;gap:5px;font-style:normal}
+.nh-txt{font-size:1rem;font-weight:800}
+.nh-txt::before{content:"Menú"}
+.nav-hamburger[aria-expanded="true"] .nh-txt::before{content:"Cerrar"}
 .rd-bar{display:none}
 @media (max-width:768px){
-  .hero-right{display:none!important}
+  .hero-right{max-height:75vw!important}
   .hero-btns .btn{flex:1 1 100%;text-align:center}
+  .wa-float{display:none!important}
   body{padding-bottom:76px}
   .rd-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:900;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom,0px));background:rgba(8,8,8,.96);border-top:1px solid #333}
   .rd-bar a{flex:1;text-align:center;padding:.85rem .4rem;border:1px solid #333;border-radius:12px;color:var(--blanco);font:600 .8rem Montserrat,sans-serif;text-decoration:none}
@@ -1386,9 +1337,8 @@ footer{
   <!-- Botón hamburguesa — solo visible en móvil -->
   <button class="nav-hamburger" id="nav-hamburger"
           aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-drawer">
-    <span></span>
-    <span></span>
-    <span></span>
+    <i class="nh-bars"><span></span><span></span><span></span></i>
+    <b class="nh-txt"></b>
   </button>
 </nav>
 
@@ -1877,32 +1827,6 @@ footer{
   </div>
 </div>
 
-<!-- SECCIÓN PROMOS CORREO -->
-<section id="promos">
-  <div class="promos-inner">
-    <div class="promos-text">
-      <span class="promos-tag">✂ Solo para los que saben</span>
-      <h2 class="promos-tit">Promos que<br><em>no se publican</em></h2>
-      <p class="promos-desc">Los mejores descuentos no llegan solos — llegan a quienes se apuntan primero. Deja tu correo y sé el primero en enterarte de ofertas exclusivas, combos de temporada y sorpresas de la barbería.</p>
-    </div>
-    <div class="promos-form-wrap">
-      <form id="promos-form" action="https://formspree.io/f/mwvaajew" method="POST">
-        <input type="hidden" name="_subject" value="Nuevo suscriptor — Promos JJ Barbería">
-        <div class="promos-input-row">
-          <input type="text" name="nombre" placeholder="Tu nombre" class="promos-input" required>
-          <input type="email" name="email" placeholder="Tu correo" class="promos-input" required>
-        </div>
-        <button type="submit" class="promos-btn">Quiero mis promos exclusivas →</button>
-        <p class="promos-legal">Sin spam. Solo lo bueno. Puedes salirte cuando quieras.</p>
-      </form>
-      <div id="promos-gracias" class="promos-gracias" style="display:none;">
-        <span class="gracias-icon">✂</span>
-        <h3>¡Ya estás dentro!</h3>
-        <p>Te avisaremos antes que a nadie cuando haya algo especial. Nos vemos en la silla.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- CONTACTO -->
 <section id="contacto">
@@ -1942,7 +1866,7 @@ footer{
 <div class="rd-bar" role="navigation" aria-label="Acciones rápidas">
   <a href="citas.html" class="rd-bar-main">✂ Agendar cita</a>
   <a href="https://www.google.com/maps?q=20.0213514,-98.7919854" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
-  <a href="https://wa.me/527716682637" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a href="#" id="rd-correo" onclick="var b=document.getElementById('btn-correo');if(b&&b.href){this.href=b.href;this.target=/^https?:/.test(b.href)?'_blank':'_self';this.rel='noopener noreferrer';}">✉ Correo</a>
 </div>
 <footer>
   <div>
@@ -2262,37 +2186,6 @@ document.getElementById('carruselTrack').addEventListener('click', async (e) => 
     btn.disabled = false;
   }
 });
-
-// ========== FORMULARIO PROMOS ==========
-const promosForm = document.getElementById('promos-form');
-const promosGracias = document.getElementById('promos-gracias');
-if (promosForm) {
-  promosForm.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const btn = promosForm.querySelector('.promos-btn');
-    btn.textContent = 'Enviando...';
-    btn.disabled = true;
-    try {
-      const res = await fetch(promosForm.action, {
-        method: 'POST',
-        body: new FormData(promosForm),
-        headers: { 'Accept': 'application/json' }
-      });
-      if (res.ok) {
-        promosForm.style.display = 'none';
-        promosGracias.style.display = 'block';
-      } else {
-        btn.textContent = 'Quiero mis promos exclusivas →';
-        btn.disabled = false;
-        alert('Algo salió mal, intenta de nuevo.');
-      }
-    } catch {
-      btn.textContent = 'Quiero mis promos exclusivas →';
-      btn.disabled = false;
-      alert('Sin conexión. Intenta de nuevo.');
-    }
-  });
-}
 
 // ========== CARRUSEL GALERÍA (dinámico) ==========
 const galeriaTrack     = document.getElementById('galeriaTrack');
