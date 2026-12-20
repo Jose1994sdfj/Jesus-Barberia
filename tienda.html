@@ -12,9 +12,9 @@
 <link rel="dns-prefetch" href="https://tareas-1b62c-default-rtdb.firebaseio.com">
 
 <!-- ══ SEO PRIMARIO ══════════════════════════════ -->
-<title>Tienda · JJ Barbería · Productos Reuzel y Suavecito · Pachuca</title>
-<meta name="description" content="Compra pomadas Reuzel y Suavecito en Pachuca — los mismos productos que usamos en JJ Barbería. Herramientas de barbero, tratamientos capilares y más. Entrega el mismo día en Pachuca.">
-<meta name="keywords" content="reuzel pachuca, suavecito pachuca, pomada barbería, productos barbería pachuca, minoxidil pachuca, tratamiento capilar, tijeras barbero, portanavaja barbero">
+<title>Tienda · JJ Barbería · Productos de barbería · Pachuca</title>
+<meta name="description" content="Tienda de JJ Barbería en Pachuca: productos de barbería elegidos por Jesús Juárez. Pago contra entrega y entrega el mismo día en Pachuca.">
+<meta name="keywords" content="tienda de barbería pachuca, productos de barbería, pomada barbería, productos para barba, jj barbería">
 <meta name="author" content="JJ Barbería — Jesús Juárez">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="https://jesus-barberia.vercel.app/tienda.html">
@@ -26,15 +26,15 @@
 <!-- ══ OPEN GRAPH (Facebook / WhatsApp) ═════════ -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JJ Barbería">
-<meta property="og:title" content="Tienda JJ Barbería · Reuzel y Suavecito en Pachuca">
-<meta property="og:description" content="Pomadas Reuzel y Suavecito en Pachuca, Hgo. Los mismos productos que usamos en la barbería. Herramientas, tratamientos y más. Entrega el mismo día.">
+<meta property="og:title" content="Tienda JJ Barbería · Productos de barbería en Pachuca">
+<meta property="og:description" content="Productos de barbería elegidos por Jesús Juárez en Pachuca, Hgo. Pago contra entrega y entrega el mismo día.">
 <meta property="og:url" content="https://jesus-barberia.vercel.app/tienda.html">
 <meta property="og:locale" content="es_MX">
 
 <!-- ══ TWITTER CARD ══════════════════════════════ -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Tienda JJ Barbería · Reuzel y Suavecito en Pachuca">
-<meta name="twitter:description" content="Pomadas Reuzel y Suavecito en Pachuca. Los mismos productos de JJ Barbería, entrega el mismo día.">
+<meta name="twitter:title" content="Tienda JJ Barbería · Productos de barbería en Pachuca">
+<meta name="twitter:description" content="Productos de barbería elegidos por Jesús Juárez en Pachuca. Entrega el mismo día.">
 
 <!-- ══ SCHEMA.ORG — Store ════════════════════════ -->
 <script type="application/ld+json">
@@ -42,7 +42,7 @@
   "@context": "https://schema.org",
   "@type": "Store",
   "name": "JJ Barbería — Tienda",
-  "description": "Tienda de productos para caballero: pomadas Reuzel y Suavecito, tratamientos capilares, herramientas profesionales de barbería.",
+  "description": "Tienda de productos de barbería de Jesús Juárez en Pachuca, Hidalgo.",
   "url": "https://jesus-barberia.vercel.app/tienda.html",
   "telephone": "+52 771 668 2637",
   "priceRange": "$45 - $990 MXN",
@@ -70,10 +70,7 @@
     "@type": "OfferCatalog",
     "name": "Productos de Barbería",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Pomadas Reuzel", "brand": { "@type": "Brand", "name": "Reuzel" } } },
-      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Pomadas Suavecito", "brand": { "@type": "Brand", "name": "Suavecito" } } },
-      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Tratamientos Capilares" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Herramientas de Barbería" } }
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Productos de Barbería" } }
     ]
   },
   "parentOrganization": {
@@ -1479,6 +1476,20 @@ html,body{overflow-x:clip;}
   .ft-brand-wa{white-space:normal; overflow-wrap:anywhere; letter-spacing:.03em; text-transform:none; font-size:.7rem;}
   .ft-copy{overflow-wrap:anywhere;}
 }
+
+/* ══ HOME DE LA TIENDA: ambiente de barbería sin depender de fotos ══ */
+.tienda-hero{position:relative;}
+.tienda-hero>*{position:relative; z-index:1;}
+.tienda-hero::before{content:"JJ✂"; position:absolute; right:-.4rem; top:5.2rem; z-index:0; font-family:'Montserrat',sans-serif; font-weight:900; font-size:clamp(6rem,30vw,12rem); line-height:1; letter-spacing:-.04em; color:rgba(214,255,0,.05); pointer-events:none; white-space:nowrap;}
+.tienda-hero::after{content:""; position:absolute; left:1rem; right:1rem; bottom:0; height:5px; border-radius:3px; background:repeating-linear-gradient(-45deg,var(--lima) 0 8px,transparent 8px 16px); opacity:.5;}
+.hero-trust{display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem; margin-top:1.3rem; max-width:520px;}
+.hero-badge{flex-direction:column; justify-content:center; text-align:center; gap:.5rem; padding:.9rem .4rem; border-radius:16px; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.08); font-size:.58rem; line-height:1.3; letter-spacing:.05em; color:rgba(240,240,237,.75);}
+.hb-ico{color:var(--lima); flex:none;}
+.hero-cta-row{margin-bottom:.4rem;}
+@media(min-width:900px){
+  .tienda-hero{padding-bottom:2.4rem;}
+  .tienda-hero-tit{font-size:clamp(2.4rem,4.6vw,3.8rem);}
+}
 </style>
 </head>
 <body>
@@ -1580,12 +1591,12 @@ html,body{overflow-x:clip;}
 
   <!-- Columna izquierda: copy -->
   <div class="tienda-hero-left">
-    <span class="tienda-hero-tag">✂ JJ Barbería · Pachuca, Hgo. · Desde 2018</span>
-    <h1 class="tienda-hero-tit">Pomadas y herramientas<br><em>que usa Jesús.</em></h1>
+    <span class="tienda-hero-tag">✂ JJ Barbería · Pachuca, Hgo.</span>
+    <h1 class="tienda-hero-tit">Productos de barbería<br><em>elegidos por Jesús.</em></h1>
     <div class="hero-trust">
-      <span class="hero-badge"><span>✓</span> Originales</span>
-      <span class="hero-badge"><span>✓</span> Pago contra entrega</span>
-      <span class="hero-badge"><span>✓</span> Entrega el mismo día</span>
+      <span class="hero-badge"><svg class="hb-ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> Originales</span>
+      <span class="hero-badge"><svg class="hb-ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6.5 9.5v.01M17.5 14.5v.01"/></svg> Pago contra entrega</span>
+      <span class="hero-badge"><svg class="hb-ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6l1-7z"/></svg> Entrega el mismo día</span>
     </div>
     <div class="hero-cta-row">
       <a href="#catalogo" class="tienda-hero-cta">
@@ -1599,16 +1610,6 @@ html,body{overflow-x:clip;}
   </div>
 
 </section>
-
-<!-- ══ MARCAS FILTROS ════════════════════════════════ -->
-<div class="marcas-banner" id="marcasBanner">
-  <span class="filtro-label">Marca</span>
-  <button class="marca-chip active" data-marca="todas">Todas</button>
-  <button class="marca-chip" data-marca="reuzel">Reuzel</button>
-  <button class="marca-chip" data-marca="suavecito">Suavecito</button>
-  <button class="marca-chip" data-marca="herramienta">✂ Herramientas</button>
-  <button class="marca-chip" data-marca="tratamiento">💊 Tratamientos</button>
-</div>
 
 <!-- ══ FILTROS PRODUCTOS ══════════════════════════ -->
 <div class="filtros-bar" id="filtrosBar">
@@ -1626,8 +1627,8 @@ html,body{overflow-x:clip;}
 <section class="catalogo" id="catalogo">
   <div class="catalogo-grid" id="catalogoGrid"></div>
   <div class="no-resultados" id="noResultados">
-    <strong>Sin resultados</strong>
-    <p>No hay productos en esta categoría todavía.</p>
+    <strong>Muy pronto</strong>
+    <p>Estamos preparando esta sección de la tienda.</p>
   </div>
 </section>
 
@@ -1829,7 +1830,7 @@ html,body{overflow-x:clip;}
     <!-- Columna 1: Marca -->
     <div class="ft-brand">
       <a href="index.html" class="ft-brand-logo">JJ✂</a>
-      <p class="ft-brand-desc">Barbería de Jesús Juárez en el Centro de Pachuca. Reuzel y Suavecito originales, entrega el mismo día en Pachuca.</p>
+      <p class="ft-brand-desc">Barbería de Jesús Juárez en el Centro de Pachuca. Productos originales, entrega el mismo día en Pachuca.</p>
       <a href="mailto:jesusjuarezperezel10@gmail.com?subject=Consulta%20de%20Producto%20%C2%B7%20JJ%20Barber%C3%ADa&body=Estimado%20Jes%C3%BAs%2C%0A%0AMe%20pongo%20en%20contacto%20para%20consultar%20un%20producto.%0A%0AAtentamente%2C%0A%5BSu%20nombre%5D" class="ft-brand-wa">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M2 6a2 2 0 012-2h16a2 2 0 012 2v.382l-10 7.5L2 6.382V6z"/></svg>
         jesusjuarezperezel10@gmail.com
