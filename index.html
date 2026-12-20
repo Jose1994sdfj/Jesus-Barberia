@@ -1272,6 +1272,57 @@ h1:not(.hero-h1),h2,h3,.sec-tit,.servicios-tit,.cupones-titulo,.prod-nombre,.pro
 .rd-bar a:focus-visible,.hero-btns a:focus-visible{outline:3px solid var(--lima);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 </style>
+<style id="movil-app">
+/* ═══ APP MÓVIL (solo ≤768px) ═══
+   Hero en tarjetas, header tipo tarjeta, menú horizontal y sin footer.
+   Solo estilos: no cambia IDs, enlaces ni lógica. Escritorio no se toca. */
+@media (max-width:768px){
+  body{background:#050505}
+
+  /* Header flotante tipo tarjeta (ya no se encima con el contenido) */
+  nav{top:calc(.6rem + env(safe-area-inset-top,0px))!important;left:.65rem!important;right:.65rem!important;padding:.5rem .55rem .5rem 1.1rem!important;border-radius:24px;background:rgba(16,16,16,.95)!important;border:1px solid rgba(255,255,255,.08);box-shadow:0 10px 30px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .nav-logo{font-size:1.5rem}
+
+  /* Home: contenedor + tarjetas */
+  .hero{display:flex!important;flex-direction:column;gap:.8rem;padding:calc(5.4rem + env(safe-area-inset-top,0px)) .65rem .6rem!important;background:none!important;overflow:visible!important}
+  .hero-left{padding:1.6rem 1.3rem 1.4rem!important;justify-content:flex-start;position:relative;overflow:hidden;border-radius:28px;border:1px solid rgba(255,255,255,.07);background:radial-gradient(120% 80% at 100% 0%,rgba(214,255,0,.09),transparent 55%),#101310!important}
+  .hero-tag{color:var(--lima)!important;font-size:.72rem!important;font-weight:800!important;letter-spacing:.1em!important;text-transform:uppercase!important;margin-bottom:1rem!important}
+  .hero-h1{font-size:clamp(3rem,14vw,4.6rem)!important;margin-bottom:1.1rem!important}
+  .hero-addr{margin-bottom:1.2rem!important}
+  .hero-btns{margin-top:0!important}
+  .hero-btns .btn-lima{justify-content:space-between!important;padding:0 .7rem 0 1.5rem!important;border-radius:20px;font-size:1.1rem!important}
+  .hero-btns .btn-lima::after{content:"→";display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(8,8,8,.12);font-size:1.15rem}
+  .hero-btns .btn-borde,.hero-btns .rd-ig{border-radius:20px}
+  .hero-right{border-radius:28px;border:1px solid rgba(255,255,255,.07);background:#0c0c0c;aspect-ratio:700/620!important;max-height:none!important;overflow:hidden!important}
+
+  /* Menú: despliegue horizontal con icono arriba y texto abajo */
+  .nav-drawer{top:calc(5.1rem + env(safe-area-inset-top,0px))!important;left:.65rem!important;right:.65rem!important;padding:.55rem!important;border-radius:24px;border:1px solid rgba(255,255,255,.08);background:rgba(16,16,16,.97)!important;max-height:calc(100vh - 6.5rem);overflow-y:auto}
+  .nav-drawer ul{flex-direction:row!important;gap:.4rem;padding:.1rem!important;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .nav-drawer ul::-webkit-scrollbar{display:none}
+  .nav-drawer ul li{width:auto!important;flex:0 0 auto;scroll-snap-align:start}
+  .nav-drawer ul li a,.nav-drawer ul li a.nav-login-link{flex-direction:column;justify-content:center!important;gap:.35rem;min-width:80px;width:auto!important;margin:0!important;padding:.75rem .6rem!important;border:none!important;border-radius:16px;background:rgba(255,255,255,.03);font-size:.78rem!important;font-weight:700!important;white-space:nowrap;color:rgba(240,240,237,.78)}
+  .nav-drawer ul li a.active,.nav-drawer ul li a.nav-login-link{color:var(--lima);background:rgba(214,255,0,.1)}
+  .nav-drawer ul li a.active::after{display:none}
+  .nav-drawer ul li a::before{font-size:1.3rem;line-height:1;content:"•"}
+  .nav-drawer-link[href="#inicio"]::before{content:"⌂"}
+  .nav-drawer-link[href="tienda.html"]::before{content:"◇"}
+  .nav-drawer-link[href="citas.html"]::before{content:"◷"}
+  .nav-drawer-link[href="escuela.html"]::before{content:"✦"}
+  .nav-drawer-link.nav-login-link::before{content:"○"}
+  #drawerContactoLink::before{content:"✉\FE0E"}
+  .drawer-protos{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:.5rem 0 0;padding:.7rem .1rem 0;scrollbar-width:none}
+  .drawer-protos::-webkit-scrollbar{display:none}
+  .drawer-proto{flex:0 0 auto}
+  .drawer-actions{padding:.7rem .1rem .1rem}
+  .nav-drawer-cta{border-radius:18px}
+
+  /* Barra inferior flotante y footer oculto en móvil */
+  .rd-bar{left:.65rem!important;right:.65rem!important;bottom:calc(.6rem + env(safe-area-inset-bottom,0px))!important;padding:.5rem!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:24px;background:rgba(16,16,16,.95)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .rd-bar a{border-radius:16px!important}
+  #install-banner{bottom:calc(6.2rem + env(safe-area-inset-bottom,0px))!important}
+  footer{display:none!important}
+}
+</style>
 </head>
 <body>
 
