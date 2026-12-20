@@ -1451,6 +1451,34 @@ nav{
 @media(max-width:480px){
   .tienda-hero{padding:5.5rem 1rem 1rem;}
 }
+
+/* ══ AJUSTE MÓVIL: proporción vertical, chips y footer dentro de pantalla ══ */
+html,body{overflow-x:clip;}
+.marca-chip{background:transparent;}
+.ft-inner>*,.benefits-grid>*{min-width:0;}
+.ft-brand-wa{max-width:100%;}
+@media(max-width:768px){
+  .tienda-hero-tag{font-size:.56rem; letter-spacing:.14em; margin-bottom:.5rem;}
+  .tienda-hero-tit{font-size:clamp(1.8rem,8.4vw,2.4rem); line-height:1.1; letter-spacing:-.02em;}
+  .hero-trust{gap:.4rem; margin-top:.9rem;}
+  .hero-badge{font-size:.55rem; padding:.3rem .65rem; letter-spacing:.04em;}
+  .hero-cta-row{display:flex; flex-direction:row; flex-wrap:nowrap; gap:.6rem; margin-top:1rem;}
+  .tienda-hero-cta,.tienda-hero-cta-ghost{flex:1 1 0; min-width:0; justify-content:center; text-align:center; padding:.8rem .6rem; font-size:.62rem; letter-spacing:.05em; white-space:normal;}
+  .marcas-banner,.filtros-bar{gap:.5rem;}
+  .marca-chip{padding:.42rem 1rem; font-size:.62rem;}
+  .catalogo{padding:1.2rem 1rem 3rem;}
+  .no-resultados{padding:2.5rem 1rem;}
+  .benefits-section{padding:2rem 1rem;}
+  .benefits-header{margin-bottom:1.2rem;}
+  .benefits-grid{grid-template-columns:1fr 1fr !important; gap:.7rem;}
+  .benefit-card{padding:1rem .9rem; gap:.5rem;}
+  .benefit-card:hover{transform:none;}
+  .benefit-icon{width:36px; height:36px; font-size:1.05rem;}
+  .benefit-title{font-size:.8rem;}
+  .benefit-desc{font-size:.68rem; line-height:1.5;}
+  .ft-brand-wa{white-space:normal; overflow-wrap:anywhere; letter-spacing:.03em; text-transform:none; font-size:.7rem;}
+  .ft-copy{overflow-wrap:anywhere;}
+}
 </style>
 </head>
 <body>
@@ -1555,13 +1583,13 @@ nav{
     <span class="tienda-hero-tag">✂ JJ Barbería · Pachuca, Hgo. · Desde 2018</span>
     <h1 class="tienda-hero-tit">Pomadas y herramientas<br><em>que usa Jesús.</em></h1>
     <div class="hero-trust">
-      <span class="hero-badge"><span>✓</span> Reuzel y Suavecito originales</span>
+      <span class="hero-badge"><span>✓</span> Originales</span>
       <span class="hero-badge"><span>✓</span> Pago contra entrega</span>
-      <span class="hero-badge"><span>✓</span> Entrega el mismo día en Pachuca</span>
+      <span class="hero-badge"><span>✓</span> Entrega el mismo día</span>
     </div>
     <div class="hero-cta-row">
       <a href="#catalogo" class="tienda-hero-cta">
-        Ver catálogo completo
+        Ver catálogo
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
       <a href="mailto:jesusjuarezperezel10@gmail.com?subject=Consulta%20de%20Producto%20%C2%B7%20JJ%20Barber%C3%ADa&body=Estimado%20Jes%C3%BAs%2C%0A%0AMe%20pongo%20en%20contacto%20para%20consultar%20un%20producto%20de%20la%20tienda.%0A%0A%5BDescriba%20el%20producto%5D%0A%0AAtentamente%2C%0A%5BSu%20nombre%5D" class="tienda-hero-cta-ghost">
