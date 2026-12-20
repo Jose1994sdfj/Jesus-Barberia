@@ -143,52 +143,50 @@ nav{
 .nav-hamburger[aria-expanded="true"] span:nth-child(2){opacity:0;width:0;}
 .nav-hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
 
-/* Drawer móvil — panel vertical compacto */
+/* Menú móvil — franja horizontal siempre visible bajo el header */
 .nav-drawer{
   display:none;
-  position:fixed; top:64px; left:0; right:0; z-index:199;
-  background:rgba(10,10,10,.97); backdrop-filter:blur(16px) saturate(1.3);
+  position:fixed; top:calc(4.9rem + env(safe-area-inset-top,0px)); left:.65rem; right:.65rem; z-index:199;
   flex-direction:column; align-items:stretch;
-  opacity:0; pointer-events:none;
-  transform:translateY(-6px);
-  transition:opacity .22s ease, transform .22s cubic-bezier(.16,1,.3,1);
-  border-bottom:1px solid rgba(255,255,255,.07);
-  box-shadow:0 12px 40px rgba(0,0,0,.6);
+  padding:.35rem; border-radius:20px;
+  background:rgba(16,16,16,.97);
+  -webkit-backdrop-filter:blur(14px) saturate(1.3); backdrop-filter:blur(14px) saturate(1.3);
+  border:1px solid rgba(255,255,255,.08);
+  box-shadow:0 10px 30px rgba(0,0,0,.5);
 }
-.nav-drawer.open{opacity:1; pointer-events:all; transform:translateY(0);}
 .nav-drawer ul{
-  list-style:none; display:flex; flex-direction:column;
-  width:100%; padding:.3rem 0; margin:0;
+  list-style:none; display:flex; flex-direction:row; gap:.4rem;
+  margin:0; padding:.1rem; overflow-x:auto;
+  scroll-snap-type:x proximity; -webkit-overflow-scrolling:touch; scrollbar-width:none;
 }
-.nav-drawer ul li{
-  width:100%;
-  opacity:0; transform:translateY(5px);
-  transition:opacity .2s ease, transform .2s cubic-bezier(.16,1,.3,1);
-}
-.nav-drawer.open ul li{opacity:1; transform:translateY(0);}
-.nav-drawer.open ul li:nth-child(1){transition-delay:.04s;}
-.nav-drawer.open ul li:nth-child(2){transition-delay:.08s;}
-.nav-drawer.open ul li:nth-child(3){transition-delay:.12s;}
-.nav-drawer.open ul li:nth-child(4){transition-delay:.16s;}
+.nav-drawer ul::-webkit-scrollbar{display:none;}
+.nav-drawer ul li{flex:0 0 auto; scroll-snap-align:start;}
 .nav-drawer ul li a{
-  display:flex; align-items:center; justify-content:space-between;
-  padding:.95rem 1.5rem;
-  font-family:'Montserrat',sans-serif; font-weight:700;
-  font-size:.82rem; letter-spacing:.1em; text-transform:uppercase;
-  color:var(--blanco); text-decoration:none;
-  border-bottom:1px solid rgba(255,255,255,.05);
-  transition:color .15s, background .15s, padding-left .15s;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.2rem;
+  min-width:72px; padding:.5rem; border-radius:16px;
+  background:rgba(255,255,255,.03);
+  font-family:'Montserrat',sans-serif; font-size:.72rem; font-weight:700;
+  letter-spacing:normal; text-transform:none; white-space:nowrap;
+  color:rgba(240,240,237,.78); text-decoration:none;
+  transition:color .15s, background .15s;
 }
-.nav-drawer ul li:last-child a{border-bottom:none;}
-.nav-drawer ul li a.active{color:var(--lima);}
-.nav-drawer ul li a.active::after{content:'●'; font-size:.4rem; color:var(--lima); flex-shrink:0;}
-.nav-drawer ul li a:hover{color:var(--lima); background:rgba(214,255,0,.04); padding-left:1.9rem;}
+.nav-drawer ul li a::before{content:"•"; font-size:1.1rem; line-height:1;}
+.nav-drawer ul li a[href="index.html"]::before{content:"⌂";}
+.nav-drawer ul li a[href="tienda.html"]::before{content:"◇";}
+.nav-drawer ul li a[href="citas.html"]::before{content:"◷";}
+.nav-drawer ul li a[href="escuela.html"]::before{content:"✦";}
+.nav-drawer ul li a#drawerMisCitasLink::before{content:"▤";}
+.nav-drawer ul li a#drawerContactoLink::before{content:"✉\FE0E";}
+.nav-drawer ul li a.active{color:var(--lima); background:rgba(214,255,0,.1);}
+.nav-drawer ul li a:hover{color:var(--lima);}
 .drawer-protos{
-  display:none; flex-wrap:wrap; gap:.5rem;
-  padding:.75rem 1.5rem 1rem; border-top:1px solid rgba(255,255,255,.06);
+  display:none; flex-wrap:nowrap; gap:.5rem; justify-content:flex-start;
+  overflow-x:auto; scrollbar-width:none;
+  margin:.5rem 0 0; padding:.7rem .1rem 0; border-top:1px solid rgba(255,255,255,.06);
 }
 .drawer-protos.open{display:flex;}
 .drawer-proto{
+  flex:0 0 auto;
   display:flex; align-items:center; gap:.45rem;
   background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08);
   border-radius:50px; padding:.4rem .85rem;
@@ -197,21 +195,8 @@ nav{
   color:var(--blanco); text-decoration:none; transition:all .18s;
 }
 .drawer-proto:hover{border-color:rgba(214,255,0,.4); color:var(--lima);}
-.drawer-actions{
-  display:flex; flex-direction:column; align-items:stretch; gap:.5rem;
-  padding:.75rem 1.5rem 1rem; border-top:1px solid rgba(255,255,255,.06);
-  opacity:0; transform:translateY(5px);
-  transition:opacity .2s ease .18s, transform .2s cubic-bezier(.16,1,.3,1) .18s;
-}
-.nav-drawer.open .drawer-actions{opacity:1; transform:translateY(0);}
-.nav-drawer-cta{
-  font-family:'Montserrat',sans-serif; font-size:.78rem; font-weight:800;
-  letter-spacing:.1em; text-transform:uppercase;
-  background:var(--lima); color:var(--negro);
-  padding:.75rem 2rem; border-radius:40px; text-decoration:none;
-  text-align:center; display:block; transition:opacity .2s;
-}
-.nav-drawer-cta:hover{opacity:.85;}
+/* Ya estás en Citas: el botón "Agendar" del menú sobra */
+.drawer-actions{display:none;}
 
 /* ══ HERO HEADER ════════════════════════════════════════════════ */
 .page-header{
@@ -1228,8 +1213,26 @@ nav{
 /* ══ RESPONSIVE ══════════════════════════════════════════════════ */
 @media(max-width:900px){
   .nav-links{display:none;}
-  .nav-hamburger{display:flex;}
+  .nav-hamburger{display:none;}
   .nav-drawer{display:flex;}
+  /* La franja solo aparece cuando el nav ya se mostró (después del login) */
+  #mainNav[style*="display:none"] ~ .nav-drawer{display:none;}
+  nav{
+    top:calc(.6rem + env(safe-area-inset-top,0px)); left:.65rem; right:.65rem;
+    min-height:56px; padding:.5rem .55rem .5rem 1.1rem; border-radius:24px;
+    background:rgba(16,16,16,.95); border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+  }
+  /* Home de citas como tarjeta */
+  .page-header{
+    margin:9.3rem .65rem .8rem; padding:1.6rem 1.3rem 1.4rem; text-align:left;
+    border-radius:28px; border:1px solid rgba(255,255,255,.07);
+    background:radial-gradient(120% 80% at 100% 0%,rgba(214,255,0,.09),transparent 55%),#101310;
+  }
+  .page-header-eyebrow{font-size:.72rem; letter-spacing:.1em; margin-bottom:1rem;}
+  .page-header h1{font-size:clamp(2.4rem,11vw,3.4rem); line-height:1; margin-bottom:1.1rem;}
+  .page-header p{max-width:none; margin:0; font-size:.95rem;}
+  #screenMyCitas,#screenAdmin{padding-top:9.3rem;}
   /* Forzar ocultos en móvil aunque JS los active con inline style */
   #navCta,
   .nav-miscitas-btn,
@@ -1241,7 +1244,7 @@ nav{
 @media(max-width:600px){
   .admin-stats{ grid-template-columns:1fr 1fr; }
   .admin-stats .stat-card:last-child{ grid-column:span 2; }
-  nav{ padding:.9rem 1.2rem; }
+  nav{ padding:.5rem .55rem .5rem 1.1rem; }
 }
 
 /* ══ PANELES EXTRA ADMIN (destacados, servicios, cupones, contactos, correos) ════ */
