@@ -1210,6 +1210,12 @@ footer{
 .prod-nombre{font-size:.85rem!important}
 .carrusel-arrow{width:44px!important;height:44px!important}
 .carrusel-nav{display:none!important}
+/* Flechas de carruseles: bien visibles (lima sólido, grandes, fáciles de tocar) */
+.carrusel-arrows{gap:.8rem!important}
+.carrusel-arrows .carrusel-arrow{width:54px!important;height:54px!important;background:var(--lima)!important;color:var(--negro)!important;border:2px solid var(--lima)!important;font-size:1.9rem!important;font-weight:900!important;line-height:1!important;padding:0!important;box-shadow:0 4px 16px rgba(214,255,0,.28)!important;transition:transform .15s,background .2s,box-shadow .2s!important;-webkit-tap-highlight-color:transparent}
+#prevGaleria,#nextGaleria,#prevServicio,#nextServicio{padding-bottom:.15em!important}
+.carrusel-arrows .carrusel-arrow:hover{background:var(--blanco)!important;border-color:var(--blanco)!important;color:var(--negro)!important;box-shadow:0 6px 20px rgba(240,240,237,.25)!important}
+.carrusel-arrows .carrusel-arrow:active{transform:scale(.92)}
 #galeriaTrack,#serviciosTrack,#carruselTrack,#productosTrack{touch-action:pan-y}
 /* Barra fija: citas y ubicación siempre a un toque */
 /* Tipografía: menos técnica, más cercana */
@@ -1261,6 +1267,8 @@ h1:not(.hero-h1),h2,h3,.sec-tit,.servicios-tit,.cupones-titulo,.prod-nombre,.pro
   .rd-bar a{flex:1;text-align:center;padding:.85rem .4rem;border:1px solid #333;border-radius:12px;color:var(--blanco);font:600 .8rem Montserrat,sans-serif;text-decoration:none}
   .rd-bar .rd-bar-main{flex:1.6;background:var(--lima);color:var(--negro);border-color:var(--lima);font-weight:800}
 }
+#rd-correo{display:flex;align-items:center;justify-content:center;gap:.5rem}
+.rd-mail-ico{flex:none;display:block}
 .rd-bar a:focus-visible,.hero-btns a:focus-visible{outline:3px solid var(--lima);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 </style>
@@ -1890,7 +1898,7 @@ h1:not(.hero-h1),h2,h3,.sec-tit,.servicios-tit,.cupones-titulo,.prod-nombre,.pro
 <div class="rd-bar" role="navigation" aria-label="Acciones rápidas">
   <a href="citas.html" class="rd-bar-main">✂ Agendar cita</a>
   <a href="https://www.google.com/maps?q=20.0213514,-98.7919854" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
-  <a href="#" id="rd-correo" onclick="var b=document.getElementById('btn-correo');if(b&&b.href){this.href=b.href;this.target=/^https?:/.test(b.href)?'_blank':'_self';this.rel='noopener noreferrer';}">✉ Correo</a>
+  <a href="#" id="rd-correo" onclick="var b=document.getElementById('btn-correo');if(b&&b.href){this.href=b.href;this.target=/^https?:/.test(b.href)?'_blank':'_self';this.rel='noopener noreferrer';}"><svg class="rd-mail-ico" width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 6a2 2 0 012-2h16a2 2 0 012 2v.382l-10 7.5L2 6.382V6z" fill="#EA4335"/><path d="M2 8.618V18a2 2 0 002 2h3V11.5L2 8.618z" fill="#4285F4"/><path d="M17 11.5V20h3a2 2 0 002-2V8.618L17 11.5z" fill="#34A853"/><path d="M7 11.5V20h10V11.5L12 15.618 7 11.5z" fill="#FBBC05"/></svg><span>Correo</span></a>
 </div>
 <footer>
   <div>
