@@ -1215,7 +1215,7 @@ footer{
 /* Tipografía: menos técnica, más cercana */
 *{text-transform:none!important;letter-spacing:normal!important}
 body,button,input,textarea,select{font-family:'Nunito Sans',system-ui,-apple-system,sans-serif!important}
-h1,h2,h3,.hero-h1,.sec-tit,.servicios-tit,.cupones-titulo,.prod-nombre,.proof-num{font-family:'Fraunces',Georgia,serif!important;font-weight:700!important;letter-spacing:-.01em!important}
+h1:not(.hero-h1),h2,h3,.sec-tit,.servicios-tit,.cupones-titulo,.prod-nombre,.proof-num{font-family:'Fraunces',Georgia,serif!important;font-weight:700!important;letter-spacing:-.01em!important}
 .nav-links{gap:2rem!important}
 .nav-links a,.nav-contacto-btn{font-size:1rem!important;font-weight:700!important;color:rgba(240,240,237,.88)!important}
 .nav-links a:hover,.nav-contacto-btn:hover{color:var(--lima)!important}
@@ -1230,6 +1230,7 @@ h1,h2,h3,.hero-h1,.sec-tit,.servicios-tit,.cupones-titulo,.prod-nombre,.proof-nu
 /* Hero: jerarquía clara y alineado con el resto de la página */
 .hero-left{padding-left:1.25rem!important;padding-right:1.25rem!important}
 .hero-h1{font-size:clamp(3.6rem,17vw,6rem)!important;line-height:.92!important;margin-bottom:1.3rem!important}
+.hero-h1{font-family:'Nunito Sans',system-ui,-apple-system,sans-serif!important;font-weight:800!important;letter-spacing:-.035em!important;line-height:.95!important}
 .hero-h1 .hero-keyword{display:inline-block!important;margin-top:1rem;padding:.3rem 1.1rem;border:1.5px solid var(--lima);border-radius:999px;color:var(--lima)!important;font-family:'Nunito Sans',sans-serif!important;font-size:1rem!important;font-weight:800!important;line-height:1.4!important}
 .hero-tag{color:var(--humo)!important}
 .hero-social-proof,.hero-addr{margin:0!important;padding:.9rem 0!important;border-top:1px solid #262626}
